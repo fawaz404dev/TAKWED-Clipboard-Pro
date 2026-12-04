@@ -1,0 +1,144 @@
+{
+  "general": {
+    "language": "auto",
+    "theme": "system",
+    "density": "comfortable",
+    "reducedMotion": "system",
+    "launchAtStartup": false,
+    "closeBehavior": "hide-to-tray"
+  },
+  "clipboard": {
+    "monitoringEnabled": true,
+    "pauseOnExcludedApp": true,
+    "excludedApps": [],
+    "maxTextBytes": 5242880,
+    "maxImageBytes": 52428800,
+    "maskPotentiallySensitivePreviews": true
+  },
+  "history": {
+    "retentionDays": 30,
+    "retentionPresets": [
+      3,
+      10,
+      15,
+      30,
+      100
+    ],
+    "groupConsecutiveDuplicates": true
+  },
+  "library": {
+    "defaultView": "list",
+    "sort": "custom"
+  },
+  "passwordVault": {
+    "pinLength": 6,
+    "allowedPinLengths": [
+      4,
+      6
+    ],
+    "sessionDurationMinutes": 30,
+    "lockOnAppRestart": true,
+    "lockOnWindowsRestart": true,
+    "progressiveDelayEnabled": true
+  },
+  "backup": {
+    "scheduleEnabled": false,
+    "includePasswordVault": true,
+    "requireSeparatePassphrase": true,
+    "defaultMode": "full"
+  },
+  "recycleBin": {
+    "retentionDays": 30
+  },
+  "quickPaste": {
+    "preferredHotkey": "Win+V",
+    "replaceWinV": false,
+    "fallbackHotkey": "Ctrl+Shift+Space",
+    "closeAfterPaste": true,
+    "pastePlainTextAvailable": true
+  },
+  "screenCapture": {
+    "hotkey": "Ctrl+Shift+Alt+S",
+    "replacePrintScreen": false,
+    "display": "primary",
+    "clickWithoutDrag": "full-display",
+    "regionDrag": true,
+    "windowCapture": false,
+    "advancedMultiMonitor": false
+  },
+  "editor": {
+    "exportFormat": "png",
+    "toolDefaults": {
+      "pen": {
+        "color": "#087AF4",
+        "width": 4,
+        "opacity": 1
+      },
+      "arrow": {
+        "color": "#087AF4",
+        "width": 4,
+        "head": "triangle",
+        "headSize": 14
+      },
+      "line": {
+        "color": "#087AF4",
+        "width": 3,
+        "style": "solid"
+      },
+      "rectangle": {
+        "stroke": "#087AF4",
+        "strokeWidth": 3,
+        "fill": null,
+        "fillOpacity": 0
+      },
+      "ellipse": {
+        "stroke": "#087AF4",
+        "strokeWidth": 3,
+        "fill": null,
+        "fillOpacity": 0
+      },
+      "highlighter": {
+        "color": "#10CEFC",
+        "width": 18,
+        "opacity": 0.35
+      },
+      "text": {
+        "fontFamilyEnglish": "thmanyah sans",
+        "fontFamilyArabic": "thmanyah sans",
+        "fontSize": 24,
+        "fontWeight": 600,
+        "color": "#061932",
+        "align": "auto"
+      },
+      "textStroke": {
+        "enabled": false,
+        "color": "#000000",
+        "width": 2
+      }
+    }
+  },
+  "quickSave": {
+    "enabled": false,
+    "directory": "Pictures/TAKWED Clipboard Pro",
+    "format": "png",
+    "filenamePattern": "TAKWED_{yyyy-MM-dd}_{HH-mm-ss}"
+  },
+  "upload": {
+    "provider": "basepic",
+    "enabled": true,
+    "sendExpiryParameter": false,
+    "maxImageBytes": 52428800,
+    "keepLocalThumbnail": true,
+    "keepFullLocalDuplicate": false,
+    "privacyNoticeAccepted": false
+  },
+  "updates": {
+    "autoCheck": false,
+    "downloadRequiresConfirmation": true
+  },
+  "privacy": {
+    "telemetry": false,
+    "cloudSync": false,
+    "autoUpload": false
+  }
+}

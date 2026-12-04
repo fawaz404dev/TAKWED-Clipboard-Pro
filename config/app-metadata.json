@@ -1,0 +1,17 @@
+{
+  "productName": "TAKWED Clipboard Pro",
+  "appId": "com.takwed.clipboardpro",
+  "version": "0.1.0",
+  "developer": "TAKWED / شركة تكويد للحلول التقنية",
+  "website": "https://takwed.net/",
+  "supportEmail": "info@takwed.net",
+  "phone": "01111933193",
+  "whatsapp": "+201111933193",
+  "founder": "فواز جمعة (Fawaz Gomaa)",
+  "founded": 2018,
+  "address": "شارع قناة السويس، قسم ثان المنصورة، المنصورة، الدقهلية، مصر",
+  "githubAccount": "https://github.com/fawaz404dev",
+  "repository": "https://github.com/fawaz404dev/TAKWED-Clipboard-Pro",
+  "license": "GPL-3.0-only",
+  "copyright": "Copyright © 2026 TAKWED. Source code licensed under GPL-3.0-only."
+}

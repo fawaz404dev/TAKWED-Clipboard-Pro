@@ -1,0 +1,117 @@
+{
+  "brand": {
+    "name": "TAKWED Clipboard Pro",
+    "primary": "#087AF4",
+    "deepNavy": "#061932",
+    "cyan": "#10CEFC",
+    "orange": "#FD9705",
+    "violet": "#7D3FEF",
+    "emerald": "#06B674"
+  },
+  "light": {
+    "background": "#F5F8FD",
+    "surface": "#FFFFFF",
+    "surfaceSecondary": "#EDF3FB",
+    "surfaceElevated": "#FFFFFF",
+    "text": "#0A1A33",
+    "textSecondary": "#61738D",
+    "border": "#DCE5F1",
+    "primaryAction": "#0866D6",
+    "primaryActionHover": "#084FAE",
+    "focus": "#087AF4",
+    "selection": "#D4E8FF"
+  },
+  "dark": {
+    "background": "#071426",
+    "surface": "#0C1D34",
+    "surfaceSecondary": "#102744",
+    "surfaceElevated": "#15304F",
+    "text": "#F4F8FF",
+    "textSecondary": "#A7B8CE",
+    "border": "#1B3655",
+    "primaryAction": "#0866D6",
+    "primaryActionHover": "#084FAE",
+    "focus": "#3B96FF",
+    "selection": "#123B68"
+  },
+  "semantic": {
+    "success": {
+      "fg": "#067647",
+      "bgLight": "#D1FADF",
+      "bgDark": "#063D2C",
+      "accent": "#06B674"
+    },
+    "warning": {
+      "fg": "#93370D",
+      "bgLight": "#FEF0C7",
+      "bgDark": "#4A2708",
+      "accent": "#FD9705"
+    },
+    "danger": {
+      "fg": "#B42318",
+      "bgLight": "#FEE4E2",
+      "bgDark": "#4A1515",
+      "accent": "#E5484D"
+    },
+    "info": {
+      "fg": "#175CD3",
+      "bgLight": "#D1E9FF",
+      "bgDark": "#102D57",
+      "accent": "#10CEFC"
+    }
+  },
+  "blueScale": {
+    "50": "#EAF4FF",
+    "100": "#D4E8FF",
+    "200": "#A9D1FF",
+    "300": "#78B6FF",
+    "400": "#3B96FF",
+    "500": "#087AF4",
+    "600": "#0866D6",
+    "700": "#084FAE",
+    "800": "#083A80",
+    "900": "#061F46"
+  },
+  "typography": {
+    "fontFamilyEnglish": "thmanyah sans",
+    "fontFamilyArabic": "thmanyah sans",
+    "editorArabic": [
+      "Cairo",
+      "Tajawal",
+      "IBM Plex Sans Arabic",
+      "Almarai",
+      "Noto Sans Arabic"
+    ],
+    "editorEnglish": [
+      "Inter",
+      "Roboto",
+      "Poppins",
+      "Montserrat",
+      "Open Sans"
+    ]
+  },
+  "motion": {
+    "instantMs": 80,
+    "microMs": 120,
+    "fastMs": 160,
+    "standardMs": 200,
+    "emphasisMs": 260,
+    "largeMs": 320,
+    "respectReducedMotion": true
+  },
+  "spacingBasePx": 4,
+  "radiiPx": {
+    "sm": 6,
+    "md": 10,
+    "lg": 14,
+    "xl": 18,
+    "2xl": 24,
+    "pill": 999
+  },
+  "contrastNotes": {
+    "whiteTextOnBrandPrimary": "#087AF4 is a brand color but measures about 4.12:1 against white; use #0866D6 for primary buttons with white text.",
+    "cyan": "Use dark foreground on cyan surfaces.",
+    "orange": "Use dark foreground on orange surfaces.",
+    "emerald": "Use dark foreground or darker semantic green for small text."
+  }
+}

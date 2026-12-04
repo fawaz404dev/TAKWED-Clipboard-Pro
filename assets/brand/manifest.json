@@ -1,0 +1,12 @@
+{
+  "product": "TAKWED Clipboard Pro",
+  "approvedFullLogo": "takwed-clipboard-pro-full-logo.png",
+  "sourceFullLogo": "takwed-clipboard-pro-full-logo-source.webp",
+  "approvedAppIcon": "takwed-clipboard-pro-app-icon-original.png",
+  "windowsIcon": "app-icon.ico",
+  "standardPng": ["app-icon-1024.png", "app-icon-512.png", "app-icon-256.png", "app-icon-128.png", "app-icon-64.png", "app-icon-48.png", "app-icon-32.png", "app-icon-16.png"],
+  "palettePreview": "brand-palette-preview.png",
+  "trayIcons": ["tray-icon-32.png", "tray-icon-64.png"],
+  "circularIconApproved": false,
+  "notes": "All app-icon size variants are resampled from the approved original icon without redesign or recoloring."
+}

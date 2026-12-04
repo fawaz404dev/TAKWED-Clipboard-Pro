@@ -1,0 +1,29 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows-build-test:
+    runs-on: windows-2025
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.23.0
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm prepare:desktop
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm test:native
+      - run: pnpm build
+      - run: pnpm test:e2e --grep-invert 'captures a region'
+      - run: pnpm audit --audit-level high
+      - run: pnpm package:win

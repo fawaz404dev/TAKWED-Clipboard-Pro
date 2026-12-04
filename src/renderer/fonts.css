@@ -1,0 +1,19 @@
+@font-face { font-family: "Cairo"; src: url("../../assets/fonts/cairo/Cairo[slnt,wght].ttf") format("truetype"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Tajawal"; src: url("../../assets/fonts/tajawal/Tajawal-Bold.ttf") format("truetype"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Tajawal"; src: url("../../assets/fonts/tajawal/Tajawal-Regular.ttf") format("truetype"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans Arabic"; src: url("../../assets/fonts/ibmplexsansarabic/IBMPlexSansArabic-Bold.ttf") format("truetype"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans Arabic"; src: url("../../assets/fonts/ibmplexsansarabic/IBMPlexSansArabic-Regular.ttf") format("truetype"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Almarai"; src: url("../../assets/fonts/almarai/Almarai-Bold.ttf") format("truetype"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Almarai"; src: url("../../assets/fonts/almarai/Almarai-Regular.ttf") format("truetype"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Arabic"; src: url("../../assets/fonts/notosansarabic/NotoSansArabic[wdth,wght].ttf") format("truetype"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../../assets/fonts/inter/Inter[opsz,wght].ttf") format("truetype"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Roboto"; src: url("../../assets/fonts/roboto/Roboto[wdth,wght].ttf") format("truetype"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Poppins"; src: url("../../assets/fonts/poppins/Poppins-Bold.ttf") format("truetype"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Poppins"; src: url("../../assets/fonts/poppins/Poppins-Regular.ttf") format("truetype"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("../../assets/fonts/montserrat/Montserrat[wght].ttf") format("truetype"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Open Sans"; src: url("../../assets/fonts/opensans/OpenSans[wdth,wght].ttf") format("truetype"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family:"thmanyah sans"; src:local("thmanyah sans Light"), local("thmanyahsans-Light"), url("takwed://app/interface-fonts/thmanyah-sans-light.otf") format("opentype"); font-style:normal; font-weight:300; font-display:swap; }
+@font-face { font-family:"thmanyah sans"; src:local("thmanyah sans Regular"), local("thmanyahsans-Regular"), url("takwed://app/interface-fonts/thmanyah-sans-regular.otf") format("opentype"); font-style:normal; font-weight:400; font-display:swap; }
+@font-face { font-family:"thmanyah sans"; src:local("thmanyah sans Medium"), local("thmanyahsans-Medium"), url("takwed://app/interface-fonts/thmanyah-sans-medium.otf") format("opentype"); font-style:normal; font-weight:500; font-display:swap; }
+@font-face { font-family:"thmanyah sans"; src:local("thmanyah sans Bold"), local("thmanyahsans-Bold"), url("takwed://app/interface-fonts/thmanyah-sans-bold.otf") format("opentype"); font-style:normal; font-weight:700; font-display:swap; }
+@font-face { font-family:"thmanyah sans"; src:local("thmanyah sans Black"), local("thmanyahsans-Black"), url("takwed://app/interface-fonts/thmanyah-sans-black.otf") format("opentype"); font-style:normal; font-weight:900; font-display:swap; }

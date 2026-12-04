@@ -1,0 +1,23 @@
+# Visual QA Checklist
+
+- [ ] Full logo and approved icon used without redesign.
+- [ ] No circular icon concept included.
+- [ ] Brand tokens used consistently.
+- [ ] Primary buttons meet contrast requirements.
+- [ ] Every button has hover/focus/pressed/disabled/loading states.
+- [ ] Copy/save/delete/move/upload/backup have distinct feedback.
+- [ ] Arabic sidebar and titlebar controls move to correct side.
+- [ ] Directional animations reverse in RTL.
+- [ ] URLs, code, email and paths remain LTR-isolated.
+- [ ] All pages tested in Light and Dark.
+- [ ] All pages tested at supported window sizes and DPI scales.
+- [ ] Reduced-motion behavior tested.
+- [ ] Empty/loading/error/success states are designed.
+- [ ] No dead controls or placeholder content.
+- [x] Settings categories checked for horizontal overflow at 820 × 580, 980 × 680, 1232 × 800, and 1500 × 900 logical pixels at 125% Windows scaling. The run included English Light/Dark and Arabic Light/Dark.
+- [x] Settings search focus, keyboard switch activation, reverse tab navigation, Escape dismissal, focus restoration, and reduced motion checked in Windows Electron.
+- [ ] Settings still needs a screen-reader pass and the remaining Windows OS and DPI combinations. See the [Settings behavior](../docs/21_SETTINGS_DEFAULTS.md).
+- [x] Quick Paste Electron screenshots captured in English Light/Dark and Arabic Light/Dark, including Arabic Dark at 380 × 350 logical pixels on a 125% Windows display.
+- [x] Quick Paste search focus, menu and dialog Escape hierarchy, PIN error and visible clipboard fallback exercised in isolated profiles.
+- [x] Shared history and library toolbars checked at 1232 × 800 and 820 × 580 in English and Arabic Light/Dark. A long category menu was also checked in the 380 × 350 Quick Paste window. [Public screenshot gallery](../docs/screenshots/README.md)
+- [ ] Quick Paste physical DPI matrix, Narrator/NVDA and IME verification. [Public screenshot gallery](../docs/screenshots/README.md)

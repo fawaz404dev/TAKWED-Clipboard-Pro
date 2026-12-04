@@ -1,0 +1,41 @@
+name: Prepare Windows release artifacts
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows-release:
+    runs-on: windows-2025
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.23.0
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm prepare:desktop
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm test:native
+      - run: pnpm package:win
+      - name: Generate inventories and checksums
+        shell: pwsh
+        run: |
+          pnpm list --prod --depth Infinity --json | Set-Content -Encoding utf8 release/dependency-tree.json
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          pnpm audit --json | Set-Content -Encoding utf8 release/security-audit.json
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          node scripts/release-artifacts.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: takwed-windows-x64
+          path: |
+            release/*.exe
+            release/*.blockmap
+            release/latest.yml
+            release/SHA256SUMS.txt
+            release/takwed-sbom.cdx.json
+            release/dependency-licenses.csv
+            release/security-audit.json

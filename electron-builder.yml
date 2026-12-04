@@ -1,0 +1,43 @@
+appId: com.takwed.clipboardpro
+productName: TAKWED Clipboard Pro
+asar: true
+directories:
+  output: release
+npmRebuild: true
+artifactName: "${name}-${version}-${arch}.${ext}"
+files:
+  - "dist/**"
+  - "package.json"
+  - "!**/*.map"
+  - "!**/*.log"
+extraResources:
+  - from: "native/build/Release/takwed_native.node"
+    to: "takwed_native.node"
+  - from: "assets/fonts/licenses"
+    to: "font-licenses"
+  - from: "LICENSE"
+    to: "LICENSE"
+  - from: "assets/brand"
+    to: "brand"
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: assets/brand/app-icon.ico
+  requestedExecutionLevel: asInvoker
+nsis:
+  include: scripts/installer.nsh
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: TAKWED Clipboard Pro
+  deleteAppDataOnUninstall: false
+publish:
+  provider: github
+  owner: fawaz404dev
+  repo: TAKWED-Clipboard-Pro
+  releaseType: release
+
